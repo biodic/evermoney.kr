@@ -28,6 +28,7 @@ ol { list-style: none; }
 .em_home_logo_wordmark { position: relative; top: 4px; width: 200px; height: 29px; } /* 아래로 4px : y의 꼬리를 뺀 글자 몸통을 아이콘 가운데에 맞춘다 */
 .em_home_top_link { font-size: 14px; font-weight: 500; color: var(--em_home_slate); text-decoration: none; }
 .em_home_top_link:hover { text-decoration: underline; }
+.em_home_top_links { display: flex; align-items: center; gap: 16px; }
 .em_home_intro { margin: auto 0; padding-top: 56px; }
 .em_home_title { font-size: 54px; font-weight: 700; line-height: 1.28; letter-spacing: -0.025em; }
 .em_home_lead { max-width: 520px; margin-top: 26px; font-size: 18px; line-height: 1.8; color: var(--em_home_sub); }
@@ -206,6 +207,7 @@ ol { list-style: none; }
 .em_home_footer_copy a:hover { text-decoration: underline; }
 .em_home_footer_link { text-decoration: none; color: var(--em_home_slate); font-weight: 500; }
 .em_home_footer_link:hover { text-decoration: underline; }
+.em_home_footer_links { display: flex; align-items: center; gap: 18px; }
 
 /* 알림 (받기 버튼을 눌렀을 때) */
 .em_home_toast { position: fixed; left: 50%; bottom: 36px; z-index: 10; max-width: calc(100vw - 40px); padding: 13px 22px; border-radius: 14px; background: var(--em_home_ink); color: #FFFFFF; font-size: 15px; font-weight: 500; text-align: center; box-shadow: 0 10px 30px rgba(68, 54, 45, 0.28); opacity: 0; visibility: hidden; transform: translate(-50%, 12px); transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s; }
@@ -226,6 +228,7 @@ ol { list-style: none; }
   .em_home_logo_icon { width: 9.444vw; height: 9.444vw; }
   .em_home_logo_wordmark { top: 0.833vw; width: 38.889vw; height: 5.625vw; }
   .em_home_top_link { font-size: 3.333vw; }
+  .em_home_top_links { flex-direction: column; align-items: flex-end; gap: 1.111vw; }
   .em_home_intro { margin: 0; padding-top: 13.333vw; }
   .em_home_title { font-size: 8.056vw; line-height: 1.32; }
   .em_home_lead { max-width: none; margin-top: 5vw; font-size: 4.167vw; line-height: 1.75; }
@@ -345,5 +348,6 @@ ol { list-style: none; }
   .em_home_feature_title { font-size: 5vw; }
   .em_home_feature_desc { max-width: none; margin-top: 2.222vw; font-size: 4.028vw; line-height: 1.75; }
   .em_home_footer { flex-direction: column; align-items: flex-start; gap: 2.222vw; padding: 6.667vw 5.556vw 11.111vw; font-size: 3.333vw; }
+  .em_home_footer_links { gap: 4.444vw; }
   .em_home_toast { bottom: 6.667vw; max-width: 88.889vw; width: max-content; padding: 3.333vw 5vw; border-radius: 3.889vw; font-size: 3.889vw; }
 }
