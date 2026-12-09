@@ -11,8 +11,8 @@
   'use strict';
 
   var em_home_store_url = {
-    ios: '', // 예: https://apps.apple.com/kr/app/id0000000000
-    android: '' // 예: https://play.google.com/store/apps/details?id=…
+    ios: 'https://apps.apple.com/kr/app/id6841856908', // App Store Connect 앱 Apple ID
+    android: 'https://play.google.com/store/apps/details?id=com.kairosdnd.evermoney' // 앱의 applicationId
   };
 
   var em_home_store_name = { ios: 'App Store', android: 'Google Play' };
