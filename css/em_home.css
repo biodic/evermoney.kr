@@ -141,6 +141,35 @@ ol { list-style: none; }
 .em_home_widget_short_list li { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 10px 0 8px; border-radius: 14px; background: rgba(25, 153, 252, 0.08); font-size: 12px; font-weight: 500; white-space: nowrap; }
 .em_home_widget_short_icon { font-size: 18px; line-height: 1; color: var(--em_home_blue_deep); }
 
+/* 4-1. 문자 · 알림으로 빠른 입력 (2026-12-10) — 문자 말풍선 → 채워진 입력 창, 아래에 Android 알림 두 장 */
+.em_home_quick { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 72px; padding: 104px 0 112px; border-top: 1px solid var(--em_home_line); }
+.em_home_quick_board { padding: 40px; border-radius: 28px; background: var(--em_home_mist); }
+.em_home_quick_sms { position: relative; max-width: 330px; padding: 14px 18px; border-radius: 22px 22px 22px 6px; background: var(--em_home_surface); box-shadow: 0 10px 26px rgba(68, 54, 45, 0.08); }
+.em_home_quick_sms_text { font-size: 14px; line-height: 1.6; }
+.em_home_quick_copy { position: absolute; top: -10px; right: -10px; padding: 2px 10px; border-radius: 10px; background: var(--em_home_ink); color: #FFFFFF; font-size: 12px; font-weight: 700; line-height: 1.6; }
+.em_home_quick_arrow { position: relative; width: 2px; height: 26px; margin: 14px auto 20px; background: var(--em_home_slate); opacity: 0.6; }
+.em_home_quick_arrow::after { content: ""; position: absolute; left: 50%; bottom: -7px; margin-left: -7px; border: 7px solid transparent; border-top-color: var(--em_home_slate); border-bottom: 0; }
+.em_home_quick_form { overflow: hidden; border-radius: 22px; background: var(--em_home_surface); box-shadow: 0 10px 26px rgba(68, 54, 45, 0.12); }
+.em_home_quick_form_bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 14px 10px 18px; font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.em_home_quick_form_save { padding: 3px 14px; border-radius: 10px; background: var(--em_home_blue); color: #FFFFFF; font-size: 13px; }
+.em_home_quick_tabs { display: flex; gap: 6px; margin: 0 14px; padding: 4px; border-radius: 12px; background: var(--em_home_mist); list-style: none; }
+.em_home_quick_tabs li { flex: 1; padding: 4px 0; border-radius: 9px; font-size: 12.5px; font-weight: 500; color: var(--em_home_sub); text-align: center; }
+.em_home_quick_tabs .em_home_quick_tab_on { background: var(--em_home_surface); font-weight: 700; color: var(--em_home_out); }
+.em_home_quick_fields { padding: 6px 18px 12px; }
+.em_home_quick_field { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--em_home_line); font-size: 14px; }
+.em_home_quick_field:last-child { border-bottom: 0; }
+.em_home_quick_label { color: var(--em_home_sub); }
+.em_home_quick_value { font-weight: 700; white-space: nowrap; }
+.em_home_quick_money { font-size: 20px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.em_home_quick_notify { margin-top: 24px; padding-top: 20px; border-top: 1px dashed rgba(83, 121, 150, 0.4); }
+.em_home_quick_os { display: inline-block; margin-bottom: 10px; padding: 1px 9px; border-radius: 6px; background: var(--em_home_surface); color: var(--em_home_slate); font-size: 12px; font-weight: 700; }
+.em_home_quick_alerts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.em_home_quick_alert { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 6px; padding: 12px 14px; border-radius: 16px; background: var(--em_home_surface); box-shadow: 0 6px 18px rgba(68, 54, 45, 0.06); font-size: 12.5px; }
+.em_home_quick_alert_from { font-weight: 700; }
+.em_home_quick_alert_kind { color: var(--em_home_sub); }
+.em_home_quick_alert_num { grid-column: 1 / -1; margin-top: 4px; font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.em_home_quick_alert_memo { grid-column: 1 / -1; color: var(--em_home_sub); }
+
 /* 5. 화면 모양 · 테마 (2026-11-30) — 같은 가계부를 두 모양으로, 아래에 색 테마 네 가지 */
 .em_home_look { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 72px; padding: 104px 0 112px; border-top: 1px solid var(--em_home_line); }
 .em_home_look_board { padding: 40px; border-radius: 28px; background: var(--em_home_mist); }
@@ -217,6 +246,7 @@ ol { list-style: none; }
 
 /* 좁은 PC · 태블릿 가로 */
 @media (max-width: 1100px) { .em_home_title { font-size: 44px; } .em_home_hero_text { padding-right: 40px; } .em_home_diary_list { width: 340px; margin-left: -170px; } .em_home_section_title { font-size: 32px; } .em_home_card, .em_home_double, .em_home_server, .em_home_move, .em_home_widget, .em_home_look { gap: 40px; } .em_home_widget_board, .em_home_look_board { padding: 24px; } .em_home_move_box { padding: 24px; } .em_home_feature { column-gap: 40px; } .em_home_bill { padding: 24px; } .em_home_book { padding: 26px 24px 24px; } .em_home_flow { padding: 28px 20px 24px; } .em_home_flow_node { padding: 10px 13px; font-size: 14px; } .em_home_sync_item { padding-right: 20px; } .em_home_sync_item + .em_home_sync_item { padding-left: 20px; } }
+@media (max-width: 1100px) { .em_home_quick { gap: 40px; } .em_home_quick_board { padding: 24px; } .em_home_quick_alert { padding: 12px; } .em_home_quick_alert_num { font-size: 14px; } }
 
 /* 모바일 : 360px 기준 vw */
 @media (max-width: 720px) {
@@ -318,6 +348,26 @@ ol { list-style: none; }
   .em_home_widget_short_list { gap: 1.667vw; }
   .em_home_widget_short_list li { gap: 1.111vw; padding: 2.500vw 0 2.222vw; border-radius: 3.333vw; font-size: 2.778vw; }
   .em_home_widget_short_icon { font-size: 4.444vw; }
+  .em_home_quick { display: block; padding: 16.667vw 0; }
+  .em_home_quick_board { margin-top: 10vw; padding: 4.444vw; border-radius: 6.111vw; }
+  .em_home_quick_sms { max-width: none; padding: 3.889vw 5vw; border-radius: 6.111vw 6.111vw 6.111vw 1.667vw; box-shadow: 0 2.778vw 7.222vw rgba(68, 54, 45, 0.08); }
+  .em_home_quick_sms_text { font-size: 3.889vw; }
+  .em_home_quick_copy { top: -2.778vw; right: -1.667vw; padding: 0.556vw 2.778vw; border-radius: 2.778vw; font-size: 3.333vw; }
+  .em_home_quick_arrow { width: 0.556vw; height: 7.222vw; margin: 3.889vw auto 5.556vw; }
+  .em_home_quick_arrow::after { bottom: -1.944vw; margin-left: -1.944vw; border-width: 1.944vw; border-bottom-width: 0; }
+  .em_home_quick_form { border-radius: 6.111vw; box-shadow: 0 2.778vw 7.222vw rgba(68, 54, 45, 0.12); }
+  .em_home_quick_form_bar { gap: 2.222vw; padding: 3.333vw 3.889vw 2.778vw 5vw; font-size: 4.167vw; }
+  .em_home_quick_form_save { padding: 0.833vw 3.889vw; border-radius: 2.778vw; font-size: 3.611vw; }
+  .em_home_quick_tabs { gap: 1.667vw; margin: 0 3.889vw; padding: 1.111vw; border-radius: 3.333vw; }
+  .em_home_quick_tabs li { padding: 1.111vw 0; border-radius: 2.500vw; font-size: 3.472vw; }
+  .em_home_quick_fields { padding: 1.667vw 5vw 3.333vw; }
+  .em_home_quick_field { gap: 3.333vw; padding: 2.500vw 0; font-size: 3.889vw; }
+  .em_home_quick_money { font-size: 5.556vw; }
+  .em_home_quick_notify { margin-top: 6.667vw; padding-top: 5.556vw; }
+  .em_home_quick_os { margin-bottom: 2.778vw; padding: 0.278vw 2.500vw; border-radius: 1.667vw; font-size: 3.333vw; }
+  .em_home_quick_alerts { gap: 3.333vw; }
+  .em_home_quick_alert { column-gap: 1.667vw; padding: 3.333vw 3.889vw; border-radius: 4.444vw; box-shadow: 0 1.667vw 5vw rgba(68, 54, 45, 0.06); font-size: 3.472vw; }
+  .em_home_quick_alert_num { margin-top: 1.111vw; font-size: 4.444vw; }
   .em_home_look { display: block; padding: 16.667vw 0; }
   .em_home_look_board { margin-top: 10vw; padding: 4.444vw; border-radius: 6.111vw; }
   .em_home_look_phones { gap: 3.333vw; }

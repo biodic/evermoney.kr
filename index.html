@@ -267,6 +267,60 @@
     </div>
   </section>
 
+  <!-- 4-1. 문자 · 알림으로 빠른 입력 (2026-12-10) -->
+  <section class="em_home_quick">
+    <div class="em_home_quick_text">
+      <h2 class="em_home_section_title">받은 결제 문자로,<br>입력은 바로 끝</h2>
+      <p class="em_home_section_desc"><span class="em_home_sentence">카드·은행 문자에서 금액과 사용처, 카드를 알아서 읽어 채웁니다.</span></p>
+      <dl class="em_home_point">
+        <div class="em_home_point_item">
+          <dt class="em_home_point_title">문자를 복사하고 열면</dt>
+          <dd class="em_home_point_desc">카드·은행 문자를 복사하고 에버머니를 열면 금액, 사용처, 카드가 채워진 입력 창이 뜹니다. iPhone과 Android 모두 됩니다.</dd>
+        </div>
+        <div class="em_home_point_item">
+          <dt class="em_home_point_title">결제 알림은 알아서 모아 둡니다 (Android)</dt>
+          <dd class="em_home_point_desc">카드·은행 앱과 문자 앱에 온 결제·입출금 알림을 모아 두었다가, 에버머니를 열면 바로 등록할 수 있게 보여 드립니다. 켜 두신 경우에만 동작합니다.</dd>
+        </div>
+        <div class="em_home_point_item">
+          <dt class="em_home_point_title">기기 안에서만</dt>
+          <dd class="em_home_point_desc">문자와 알림 내용은 기기 안에서만 분석하고, 밖으로 보내지 않습니다.</dd>
+        </div>
+      </dl>
+    </div>
+
+    <!-- 예시 화면 (실제 데이터가 아니다) — 입력 창은 앱의 작성 화면 문구(날짜 제목 · 저장 · 수입/지출/이체/저축 · 금액 · 내역 · 카드)에 맞췄다 -->
+    <div class="em_home_quick_board" role="img" aria-label="예시: 결제 문자 '[Web발신] 생활카드 승인 12,800원 일시불 12/10 08:42 동네카페'를 복사하고 에버머니를 열면, 2026년 12월 10일 지출로 금액 12,800원, 내역 동네카페, 카드 생활카드가 채워진 입력 창이 뜬다. Android에서는 결제 알림 '쇼핑카드 승인 32,000원 온라인쇼핑'과 '○○은행 입금 3,200,000원 급여'를 모아 둔다.">
+      <div class="em_home_quick_flow" aria-hidden="true">
+        <div class="em_home_quick_sms">
+          <p class="em_home_quick_sms_text">[Web발신]<br>생활카드 승인 12,800원 일시불<br>12/10 08:42 동네카페</p>
+          <span class="em_home_quick_copy">복사</span>
+        </div>
+        <div class="em_home_quick_arrow"></div>
+        <div class="em_home_quick_form">
+          <p class="em_home_quick_form_bar"><span>2026.12.10 (목)</span><span class="em_home_quick_form_save">저장</span></p>
+          <ul class="em_home_quick_tabs">
+            <li>수입</li>
+            <li class="em_home_quick_tab_on">지출</li>
+            <li>이체</li>
+            <li>저축</li>
+          </ul>
+          <div class="em_home_quick_fields">
+            <p class="em_home_quick_field"><span class="em_home_quick_label">금액</span><span class="em_home_quick_value em_home_quick_money em_home_amount_out">12,800원</span></p>
+            <p class="em_home_quick_field"><span class="em_home_quick_label">내역</span><span class="em_home_quick_value">동네카페</span></p>
+            <p class="em_home_quick_field"><span class="em_home_quick_label">카드</span><span class="em_home_quick_value">생활카드</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="em_home_quick_notify" aria-hidden="true">
+        <p class="em_home_quick_os">Android</p>
+        <div class="em_home_quick_alerts">
+          <p class="em_home_quick_alert"><span class="em_home_quick_alert_from">쇼핑카드</span><span class="em_home_quick_alert_kind">승인</span><span class="em_home_quick_alert_num em_home_amount_out">32,000원</span><span class="em_home_quick_alert_memo">온라인쇼핑</span></p>
+          <p class="em_home_quick_alert"><span class="em_home_quick_alert_from">○○은행</span><span class="em_home_quick_alert_kind">입금</span><span class="em_home_quick_alert_num em_home_amount_in">3,200,000원</span><span class="em_home_quick_alert_memo">급여</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 5. 화면 모양 · 테마 (2026-11-30) -->
   <section class="em_home_look">
     <div class="em_home_look_text">
@@ -324,11 +378,6 @@
   <!-- 6. 그 밖의 기능 (2026-11-30 맨 아래로 옮김) -->
   <section class="em_home_feature" aria-label="그 밖의 기능">
     <article class="em_home_feature_item">
-      <svg class="em_home_feature_icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M11 6.5H9A2.5 2.5 0 006.5 9v16A2.5 2.5 0 009 27.5h14a2.5 2.5 0 002.5-2.5V9A2.5 2.5 0 0023 6.5h-2M12.5 4.5h7A1.5 1.5 0 0121 6v1a1.5 1.5 0 01-1.5 1.5h-7A1.5 1.5 0 0111 7V6a1.5 1.5 0 011.5-1.5zM11.5 15h9M11.5 20h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <h3 class="em_home_feature_title">문자를 복사하면 입력이 끝납니다</h3>
-      <p class="em_home_feature_desc"><span class="em_home_sentence">카드·은행 문자를 복사하고 에버머니를 열면 금액과 사용처, 카드가 채워집니다.</span><span class="em_home_sentence">문자 내용은 기기 안에서만 분석합니다.</span></p>
-    </article>
-    <article class="em_home_feature_item">
       <svg class="em_home_feature_icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 7.5h16A2.5 2.5 0 0126.5 10v14a2.500 2.5 0 01-2.5 2.5H8A2.5 2.5 0 015.5 24V10A2.5 2.5 0 018 7.5zM5.5 13h21M11 4.5v5M21 4.5v5M11.500 20.500l3 3 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <h3 class="em_home_feature_title">월 고정금액은 알아서 등록됩니다</h3>
       <p class="em_home_feature_desc"><span class="em_home_sentence">구독료, 통신비, 적금처럼 매달 나가는 돈은 정해 둔 날짜에 자동으로 등록됩니다.</span><span class="em_home_sentence">휴일이면 앞뒤 영업일로 옮길 수 있습니다.</span></p>
@@ -337,11 +386,6 @@
       <svg class="em_home_feature_icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M9.5 14.5v-4a6.5 6.5 0 0113 0v4M8.5 14.5h15a2 2 0 012 2v9a2 2 0 01-2 2h-15a2 2 0 01-2-2v-9a2 2 0 012-2zM16 19.5v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <h3 class="em_home_feature_title">백업은 내 암호로 잠급니다</h3>
       <p class="em_home_feature_desc"><span class="em_home_sentence">백업 파일은 직접 정하신 암호로 암호화되어 고르신 곳에 저장됩니다.</span><span class="em_home_sentence">기기를 바꾸실 때에도 그대로 옮겨 가실 수 있습니다.</span></p>
-    </article>
-    <article class="em_home_feature_item">
-      <svg class="em_home_feature_icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4.5h11l6.500 6.500V25A2.5 2.5 0 0123 27.5H8A2.5 2.5 0 015.500 25V7A2.5 2.5 0 018 4.5zM18.500 4.500V11.500h7M10.500 16.500h10.500v7H10.500zM10.500 20h10.500M15.500 16.500v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <h3 class="em_home_feature_title">Excel로 내보내고, 다시 가져옵니다</h3>
-      <p class="em_home_feature_desc"><span class="em_home_sentence">가계부 전체를 Excel 파일로 내보내 컴퓨터에서도 열어 보실 수 있습니다.</span><span class="em_home_sentence">내보낸 파일은 열이 자동으로 맞춰져 언제든 다시 가져오실 수 있습니다.</span></p>
     </article>
   </section>
 </main>
