@@ -141,9 +141,14 @@ ol { list-style: none; }
 .em_home_widget_short_list li { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 10px 0 8px; border-radius: 14px; background: rgba(25, 153, 252, 0.08); font-size: 12px; font-weight: 500; white-space: nowrap; }
 .em_home_widget_short_icon { font-size: 18px; line-height: 1; color: var(--em_home_blue_deep); }
 
-/* 4-1. 문자 · 알림으로 빠른 입력 (2026-12-10) — 문자 말풍선 → 채워진 입력 창, 아래에 Android 알림 두 장 */
+/* 4-1. 문자 · 알림으로 빠른 입력 (2026-12-10) — 위에 Android 알림 두 장, 점선 아래에 문자 말풍선 → 채워진 입력 창. 묶음마다 플랫폼 뱃지 */
 .em_home_quick { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 72px; padding: 104px 0 112px; border-top: 1px solid var(--em_home_line); }
 .em_home_quick_board { padding: 40px; border-radius: 28px; background: var(--em_home_mist); }
+.em_home_quick_point_title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.em_home_quick_badges { display: flex; gap: 6px; }
+.em_home_quick_board .em_home_quick_badges { margin-bottom: 10px; }
+.em_home_quick_badge { display: inline-block; padding: 1px 9px; border: 1px solid var(--em_home_line); border-radius: 6px; background: var(--em_home_surface); color: var(--em_home_slate); font-size: 12px; font-weight: 700; line-height: 1.6; letter-spacing: 0; }
+.em_home_quick_flow { margin-top: 24px; }
 .em_home_quick_sms { position: relative; max-width: 330px; padding: 14px 18px; border-radius: 22px 22px 22px 6px; background: var(--em_home_surface); box-shadow: 0 10px 26px rgba(68, 54, 45, 0.08); }
 .em_home_quick_sms_text { font-size: 14px; line-height: 1.6; }
 .em_home_quick_copy { position: absolute; top: -10px; right: -10px; padding: 2px 10px; border-radius: 10px; background: var(--em_home_ink); color: #FFFFFF; font-size: 12px; font-weight: 700; line-height: 1.6; }
@@ -161,8 +166,7 @@ ol { list-style: none; }
 .em_home_quick_label { color: var(--em_home_sub); }
 .em_home_quick_value { font-weight: 700; white-space: nowrap; }
 .em_home_quick_money { font-size: 20px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.em_home_quick_notify { margin-top: 24px; padding-top: 20px; border-top: 1px dashed rgba(83, 121, 150, 0.4); }
-.em_home_quick_os { display: inline-block; margin-bottom: 10px; padding: 1px 9px; border-radius: 6px; background: var(--em_home_surface); color: var(--em_home_slate); font-size: 12px; font-weight: 700; }
+.em_home_quick_notify { padding-bottom: 24px; border-bottom: 1px dashed rgba(83, 121, 150, 0.4); }
 .em_home_quick_alerts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .em_home_quick_alert { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 6px; padding: 12px 14px; border-radius: 16px; background: var(--em_home_surface); box-shadow: 0 6px 18px rgba(68, 54, 45, 0.06); font-size: 12.5px; }
 .em_home_quick_alert_from { font-weight: 700; }
@@ -350,6 +354,11 @@ ol { list-style: none; }
   .em_home_widget_short_icon { font-size: 4.444vw; }
   .em_home_quick { display: block; padding: 16.667vw 0; }
   .em_home_quick_board { margin-top: 10vw; padding: 4.444vw; border-radius: 6.111vw; }
+  .em_home_quick_point_title { gap: 1.111vw 2.778vw; }
+  .em_home_quick_badges { gap: 1.667vw; }
+  .em_home_quick_board .em_home_quick_badges { margin-bottom: 2.778vw; }
+  .em_home_quick_badge { padding: 0.278vw 2.500vw; border-radius: 1.667vw; font-size: 3.333vw; }
+  .em_home_quick_flow { margin-top: 6.667vw; }
   .em_home_quick_sms { max-width: none; padding: 3.889vw 5vw; border-radius: 6.111vw 6.111vw 6.111vw 1.667vw; box-shadow: 0 2.778vw 7.222vw rgba(68, 54, 45, 0.08); }
   .em_home_quick_sms_text { font-size: 3.889vw; }
   .em_home_quick_copy { top: -2.778vw; right: -1.667vw; padding: 0.556vw 2.778vw; border-radius: 2.778vw; font-size: 3.333vw; }
@@ -363,8 +372,7 @@ ol { list-style: none; }
   .em_home_quick_fields { padding: 1.667vw 5vw 3.333vw; }
   .em_home_quick_field { gap: 3.333vw; padding: 2.500vw 0; font-size: 3.889vw; }
   .em_home_quick_money { font-size: 5.556vw; }
-  .em_home_quick_notify { margin-top: 6.667vw; padding-top: 5.556vw; }
-  .em_home_quick_os { margin-bottom: 2.778vw; padding: 0.278vw 2.500vw; border-radius: 1.667vw; font-size: 3.333vw; }
+  .em_home_quick_notify { padding-bottom: 6.667vw; }
   .em_home_quick_alerts { gap: 3.333vw; }
   .em_home_quick_alert { column-gap: 1.667vw; padding: 3.333vw 3.889vw; border-radius: 4.444vw; box-shadow: 0 1.667vw 5vw rgba(68, 54, 45, 0.06); font-size: 3.472vw; }
   .em_home_quick_alert_num { margin-top: 1.111vw; font-size: 4.444vw; }

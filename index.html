@@ -274,12 +274,12 @@
       <p class="em_home_section_desc"><span class="em_home_sentence">카드·은행 문자에서 금액과 사용처, 카드를 알아서 읽어 채웁니다.</span></p>
       <dl class="em_home_point">
         <div class="em_home_point_item">
-          <dt class="em_home_point_title">문자를 복사하고 열면</dt>
-          <dd class="em_home_point_desc">카드·은행 문자를 복사하고 에버머니를 열면 금액, 사용처, 카드가 채워진 입력 창이 뜹니다. iPhone과 Android 모두 됩니다.</dd>
+          <dt class="em_home_point_title em_home_quick_point_title">결제 알림은 알아서 모아 둡니다<span class="em_home_quick_badges"><span class="em_home_quick_badge em_home_quick_badge_android">Android</span></span></dt>
+          <dd class="em_home_point_desc">카드·은행 앱과 문자 앱에 온 결제·입출금 알림을 모아 두었다가, 에버머니를 열면 바로 등록할 수 있게 보여 드립니다. 켜 두신 경우에만 동작합니다.</dd>
         </div>
         <div class="em_home_point_item">
-          <dt class="em_home_point_title">결제 알림은 알아서 모아 둡니다 (Android)</dt>
-          <dd class="em_home_point_desc">카드·은행 앱과 문자 앱에 온 결제·입출금 알림을 모아 두었다가, 에버머니를 열면 바로 등록할 수 있게 보여 드립니다. 켜 두신 경우에만 동작합니다.</dd>
+          <dt class="em_home_point_title em_home_quick_point_title">문자를 복사하고 열면<span class="em_home_quick_badges"><span class="em_home_quick_badge em_home_quick_badge_ios">iOS</span><span class="em_home_quick_badge em_home_quick_badge_android">Android</span></span></dt>
+          <dd class="em_home_point_desc">카드·은행 문자를 복사하고 에버머니를 열면 문자를 알아서 가져옵니다. "가계부 작성"을 누르면 금액, 사용처, 카드가 채워집니다.</dd>
         </div>
         <div class="em_home_point_item">
           <dt class="em_home_point_title">기기 안에서만</dt>
@@ -289,8 +289,16 @@
     </div>
 
     <!-- 예시 화면 (실제 데이터가 아니다) — 입력 창은 앱의 작성 화면 문구(날짜 제목 · 저장 · 수입/지출/이체/저축 · 금액 · 내역 · 카드)에 맞췄다 -->
-    <div class="em_home_quick_board" role="img" aria-label="예시: 결제 문자 '[Web발신] 생활카드 승인 12,800원 일시불 12/10 08:42 동네카페'를 복사하고 에버머니를 열면, 2026년 12월 10일 지출로 금액 12,800원, 내역 동네카페, 카드 생활카드가 채워진 입력 창이 뜬다. Android에서는 결제 알림 '쇼핑카드 승인 32,000원 온라인쇼핑'과 '○○은행 입금 3,200,000원 급여'를 모아 둔다.">
+    <div class="em_home_quick_board" role="img" aria-label="예시: Android에서는 결제 알림 '쇼핑카드 승인 32,000원 온라인쇼핑'과 '○○은행 입금 3,200,000원 급여'를 알아서 모아 둔다. iOS와 Android에서 결제 문자 '[Web발신] 생활카드 승인 12,800원 일시불 12/10 08:42 동네카페'를 복사하고 에버머니를 열면 문자를 가져오고, 가계부 작성을 누르면 2026년 12월 10일 지출로 금액 12,800원, 내역 동네카페, 카드 생활카드가 채워진다.">
+      <div class="em_home_quick_notify" aria-hidden="true">
+        <p class="em_home_quick_badges"><span class="em_home_quick_badge em_home_quick_badge_android">Android</span></p>
+        <div class="em_home_quick_alerts">
+          <p class="em_home_quick_alert"><span class="em_home_quick_alert_from">쇼핑카드</span><span class="em_home_quick_alert_kind">승인</span><span class="em_home_quick_alert_num em_home_amount_out">32,000원</span><span class="em_home_quick_alert_memo">온라인쇼핑</span></p>
+          <p class="em_home_quick_alert"><span class="em_home_quick_alert_from">○○은행</span><span class="em_home_quick_alert_kind">입금</span><span class="em_home_quick_alert_num em_home_amount_in">3,200,000원</span><span class="em_home_quick_alert_memo">급여</span></p>
+        </div>
+      </div>
       <div class="em_home_quick_flow" aria-hidden="true">
+        <p class="em_home_quick_badges"><span class="em_home_quick_badge em_home_quick_badge_ios">iOS</span><span class="em_home_quick_badge em_home_quick_badge_android">Android</span></p>
         <div class="em_home_quick_sms">
           <p class="em_home_quick_sms_text">[Web발신]<br>생활카드 승인 12,800원 일시불<br>12/10 08:42 동네카페</p>
           <span class="em_home_quick_copy">복사</span>
@@ -309,13 +317,6 @@
             <p class="em_home_quick_field"><span class="em_home_quick_label">내역</span><span class="em_home_quick_value">동네카페</span></p>
             <p class="em_home_quick_field"><span class="em_home_quick_label">카드</span><span class="em_home_quick_value">생활카드</span></p>
           </div>
-        </div>
-      </div>
-      <div class="em_home_quick_notify" aria-hidden="true">
-        <p class="em_home_quick_os">Android</p>
-        <div class="em_home_quick_alerts">
-          <p class="em_home_quick_alert"><span class="em_home_quick_alert_from">쇼핑카드</span><span class="em_home_quick_alert_kind">승인</span><span class="em_home_quick_alert_num em_home_amount_out">32,000원</span><span class="em_home_quick_alert_memo">온라인쇼핑</span></p>
-          <p class="em_home_quick_alert"><span class="em_home_quick_alert_from">○○은행</span><span class="em_home_quick_alert_kind">입금</span><span class="em_home_quick_alert_num em_home_amount_in">3,200,000원</span><span class="em_home_quick_alert_memo">급여</span></p>
         </div>
       </div>
     </div>
