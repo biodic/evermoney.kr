@@ -67,6 +67,7 @@
         "서버 없이 동기화 — iCloud Drive, Google Drive, 같은 네트워크(P2P)",
         "다른 가계부 앱이나 직접 만든 Excel 가계부 가져오기",
         "복식부기",
+        "가계부 여러 개(프리미엄 최대 5개) — 가계부마다 자산, 카드, 분류를 따로",
         "홈 화면 위젯",
         "결제 문자 복사, Android 결제 알림 가져오기로 빠른 입력",
         "가벼운 화면, 클래식 화면, 색 테마 4가지와 다크 모드",
@@ -387,6 +388,48 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- 4-2. 가계부를 나눠 쓰기 (2026-12-18, 0.9.1) -->
+  <section class="em_home_ledgers">
+    <div class="em_home_ledgers_text">
+      <h2 class="em_home_section_title">돈의 주인이 다르면,<br>가계부도 나눠서</h2>
+      <p class="em_home_section_desc"><span class="em_home_sentence">가계부를 하나 더 만들어, 섞이면 안 되는 돈을 따로 기록합니다.</span></p>
+      <dl class="em_home_point">
+        <div class="em_home_point_item">
+          <dt class="em_home_point_title">생활비와 내 용돈</dt>
+          <dd class="em_home_point_desc">생활비 가계부는 가족과 함께 동기화하고, 내 용돈 가계부는 내 기기에만 둡니다.</dd>
+        </div>
+        <div class="em_home_point_item">
+          <dt class="em_home_point_title">부업, 큰일, 부모님 생활비</dt>
+          <dd class="em_home_point_desc">부업 수입과 지출, 결혼 준비나 이사에 든 돈, 대신 챙겨 드리는 부모님 생활비를 살림과 나눠 봅니다.</dd>
+        </div>
+        <div class="em_home_point_item">
+          <dt class="em_home_point_title">가계부마다 따로, 전환은 바로</dt>
+          <dd class="em_home_point_desc"><span class="em_home_sentence">가계부마다 자산, 카드, 분류를 따로 두고 화면 위쪽에서 바로 바꿔 엽니다.</span><span class="em_home_sentence">가계부끼리 돈을 옮기면 한쪽에는 지출로, 다른 쪽에는 수입으로 함께 적힙니다.</span></dd>
+        </div>
+      </dl>
+      <p class="em_home_ledgers_note">가계부는 프리미엄에서 최대 5개까지 만들 수 있습니다. 동기화는 기본 가계부에만 적용되고, 추가 가계부는 그 기기에만 저장됩니다.</p>
+    </div>
+
+    <!-- 예시 화면 (실제 데이터가 아니다) — 앱 0.9.1의 가벼운 화면 탭 줄(내역 · 달력 · 메모) 오른쪽 가계부 전환 칩([색 점] 이름 ▾)과 가계부 시트 · 가계부 관리 줄([색 점] 이름 · 기본 · 지금 가계부 ✓ · ＋ 가계부 추가)에 맞췄다. 앱 목록에는 동기화 표시가 없어 넣지 않았다 -->
+    <div class="em_home_ledgers_board" role="img" aria-label="예시: 화면 위쪽 탭 줄 오른쪽의 가계부 전환 칩에 지금 가계부 '우리 집 생활비'가 보인다. 칩을 누르면 가계부 목록이 열리고, 우리 집 생활비(기본, 지금 가계부), 내 용돈, 부업, 결혼 준비가 있으며 맨 아래에 가계부 추가가 있다.">
+      <div class="em_home_ledgers_bar" aria-hidden="true">
+        <ul class="em_home_ledgers_tabs">
+          <li class="em_home_ledgers_tab_on">내역</li>
+          <li>달력</li>
+          <li>메모</li>
+        </ul>
+        <span class="em_home_ledgers_chip"><span class="em_home_ledgers_dot em_home_ledgers_dot_blue"></span>우리 집 생활비<span class="em_home_ledgers_arrow">▾</span></span>
+      </div>
+      <ul class="em_home_ledgers_list" aria-hidden="true">
+        <li class="em_home_ledgers_row em_home_ledgers_row_on"><span class="em_home_ledgers_dot em_home_ledgers_dot_blue"></span><span class="em_home_ledgers_name">우리 집 생활비</span><span class="em_home_ledgers_badge">기본</span><span class="em_home_ledgers_check">✓</span></li>
+        <li class="em_home_ledgers_row"><span class="em_home_ledgers_dot em_home_ledgers_dot_rose"></span><span class="em_home_ledgers_name">내 용돈</span></li>
+        <li class="em_home_ledgers_row"><span class="em_home_ledgers_dot em_home_ledgers_dot_forest"></span><span class="em_home_ledgers_name">부업</span></li>
+        <li class="em_home_ledgers_row"><span class="em_home_ledgers_dot em_home_ledgers_dot_mono"></span><span class="em_home_ledgers_name">결혼 준비</span></li>
+        <li class="em_home_ledgers_row em_home_ledgers_add"><span class="em_home_ledgers_plus">＋</span><span class="em_home_ledgers_name">가계부 추가</span></li>
+      </ul>
     </div>
   </section>
 

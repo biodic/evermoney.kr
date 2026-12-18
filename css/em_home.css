@@ -174,6 +174,31 @@ ol { list-style: none; }
 .em_home_quick_alert_num { grid-column: 1 / -1; margin-top: 4px; font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .em_home_quick_alert_memo { grid-column: 1 / -1; color: var(--em_home_sub); }
 
+/* 4-2. 가계부를 나눠 쓰기 (2026-12-18, 0.9.1) — 위에 탭 줄 + 가계부 전환 칩, 아래에 가계부 목록 네 줄 + 가계부 추가. 점 색은 색 테마 네 가지 */
+.em_home_ledgers { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 72px; padding: 104px 0 112px; border-top: 1px solid var(--em_home_line); }
+.em_home_ledgers_note { max-width: 520px; margin-top: 24px; font-size: 13.5px; line-height: 1.75; color: var(--em_home_slate); }
+.em_home_ledgers_board { padding: 40px; border-radius: 28px; background: var(--em_home_mist); }
+.em_home_ledgers_bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px 10px 18px; border-radius: 18px; background: var(--em_home_surface); box-shadow: 0 6px 18px rgba(68, 54, 45, 0.06); }
+.em_home_ledgers_tabs { display: flex; gap: 16px; margin: 0; padding: 0; list-style: none; font-size: 15px; font-weight: 500; color: var(--em_home_sub); }
+.em_home_ledgers_tab_on { font-weight: 700; color: var(--em_home_ink); }
+.em_home_ledgers_chip { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 10px 0 12px; border-radius: 16px; background: var(--em_home_mist); font-size: 14px; font-weight: 700; white-space: nowrap; }
+.em_home_ledgers_dot { flex: none; width: 10px; height: 10px; border-radius: 50%; }
+.em_home_ledgers_dot_blue { background: #1999FC; }
+.em_home_ledgers_dot_rose { background: #E35D6A; }
+.em_home_ledgers_dot_forest { background: #2FA86B; }
+.em_home_ledgers_dot_mono { background: #5A6270; }
+.em_home_ledgers_arrow { font-size: 12px; color: var(--em_home_slate); }
+.em_home_ledgers_list { margin: 20px 0 0; padding: 6px 0; border-radius: 22px; background: var(--em_home_surface); box-shadow: 0 10px 26px rgba(68, 54, 45, 0.12); list-style: none; }
+.em_home_ledgers_row { display: flex; align-items: center; gap: 12px; padding: 13px 20px; border-bottom: 1px solid var(--em_home_line); font-size: 15.5px; font-weight: 500; }
+.em_home_ledgers_row:last-child { border-bottom: 0; }
+.em_home_ledgers_row .em_home_ledgers_dot { width: 14px; height: 14px; }
+.em_home_ledgers_name { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.em_home_ledgers_row_on .em_home_ledgers_name { font-weight: 700; }
+.em_home_ledgers_badge { flex: none; margin-left: -4px; padding: 1px 8px; border-radius: 6px; background: rgba(25, 153, 252, 0.14); font-size: 12px; font-weight: 700; line-height: 1.6; color: var(--em_home_blue_deep); }
+.em_home_ledgers_check { flex: none; width: 20px; margin-left: auto; font-size: 16px; font-weight: 700; color: var(--em_home_blue_deep); text-align: center; }
+.em_home_ledgers_add { font-weight: 700; color: var(--em_home_blue_deep); }
+.em_home_ledgers_plus { flex: none; width: 14px; font-size: 16px; line-height: 1; text-align: center; }
+
 /* 5. 화면 모양 · 테마 (2026-11-30) — 같은 가계부를 두 모양으로, 아래에 색 테마 네 가지 */
 .em_home_look { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 72px; padding: 104px 0 112px; border-top: 1px solid var(--em_home_line); }
 .em_home_look_board { padding: 40px; border-radius: 28px; background: var(--em_home_mist); }
@@ -251,6 +276,7 @@ ol { list-style: none; }
 /* 좁은 PC · 태블릿 가로 */
 @media (max-width: 1100px) { .em_home_title { font-size: 44px; } .em_home_hero_text { padding-right: 40px; } .em_home_diary_list { width: 340px; margin-left: -170px; } .em_home_section_title { font-size: 32px; } .em_home_card, .em_home_double, .em_home_server, .em_home_move, .em_home_widget, .em_home_look { gap: 40px; } .em_home_widget_board, .em_home_look_board { padding: 24px; } .em_home_move_box { padding: 24px; } .em_home_feature { column-gap: 40px; } .em_home_bill { padding: 24px; } .em_home_book { padding: 26px 24px 24px; } .em_home_flow { padding: 28px 20px 24px; } .em_home_flow_node { padding: 10px 13px; font-size: 14px; } .em_home_sync_item { padding-right: 20px; } .em_home_sync_item + .em_home_sync_item { padding-left: 20px; } }
 @media (max-width: 1100px) { .em_home_quick { gap: 40px; } .em_home_quick_board { padding: 24px; } .em_home_quick_alert { padding: 12px; } .em_home_quick_alert_num { font-size: 14px; } }
+@media (max-width: 1100px) { .em_home_ledgers { gap: 40px; } .em_home_ledgers_board { padding: 24px; } }
 
 /* 모바일 : 360px 기준 vw */
 @media (max-width: 720px) {
@@ -376,6 +402,20 @@ ol { list-style: none; }
   .em_home_quick_alerts { gap: 3.333vw; }
   .em_home_quick_alert { column-gap: 1.667vw; padding: 3.333vw 3.889vw; border-radius: 4.444vw; box-shadow: 0 1.667vw 5vw rgba(68, 54, 45, 0.06); font-size: 3.472vw; }
   .em_home_quick_alert_num { margin-top: 1.111vw; font-size: 4.444vw; }
+  .em_home_ledgers { display: block; padding: 16.667vw 0; }
+  .em_home_ledgers_note { max-width: none; margin-top: 5.556vw; font-size: 3.333vw; line-height: 1.7; }
+  .em_home_ledgers_board { margin-top: 10vw; padding: 4.444vw; border-radius: 6.111vw; }
+  .em_home_ledgers_bar { gap: 2.222vw; padding: 2.222vw 2.778vw 2.222vw 4.167vw; border-radius: 4.444vw; box-shadow: 0 1.667vw 5vw rgba(68, 54, 45, 0.06); }
+  .em_home_ledgers_tabs { gap: 3.333vw; font-size: 3.611vw; }
+  .em_home_ledgers_chip { gap: 1.389vw; height: 8.889vw; padding: 0 2.222vw 0 2.778vw; border-radius: 4.444vw; font-size: 3.611vw; }
+  .em_home_ledgers_dot { width: 2.5vw; height: 2.5vw; }
+  .em_home_ledgers_arrow { font-size: 3.056vw; }
+  .em_home_ledgers_list { margin-top: 4.444vw; padding: 1.111vw 0; border-radius: 5vw; box-shadow: 0 2.778vw 7.222vw rgba(68, 54, 45, 0.12); }
+  .em_home_ledgers_row { gap: 3.333vw; padding: 3.333vw 4.444vw; font-size: 3.889vw; }
+  .em_home_ledgers_row .em_home_ledgers_dot { width: 3.333vw; height: 3.333vw; }
+  .em_home_ledgers_badge { margin-left: -1.111vw; padding: 0.278vw 2.222vw; border-radius: 1.667vw; font-size: 3.056vw; }
+  .em_home_ledgers_check { width: 5.556vw; font-size: 4.167vw; }
+  .em_home_ledgers_plus { width: 3.333vw; font-size: 4.167vw; }
   .em_home_look { display: block; padding: 16.667vw 0; }
   .em_home_look_board { margin-top: 10vw; padding: 4.444vw; border-radius: 6.111vw; }
   .em_home_look_phones { gap: 3.333vw; }
