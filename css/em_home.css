@@ -37,7 +37,6 @@ ol { list-style: none; }
 .em_home_store_btn img { width: 168px; height: 56px; }
 .em_home_store_btn:hover { opacity: 0.86; }
 .em_home_store_btn:active { transform: scale(0.98); }
-.em_home_store_status { margin-top: 14px; font-size: 14px; color: var(--em_home_slate); }
 
 /* 첫 화면 오른쪽 : 세월이 쌓인 가계부 (예시) */
 .em_home_hero_diary { position: relative; overflow: hidden; background: var(--em_home_blue); }
@@ -294,7 +293,6 @@ ol { list-style: none; }
   .em_home_store { gap: 2.222vw; margin-top: 7.778vw; }
   .em_home_store_btn { border-radius: 2.222vw; }
   .em_home_store_btn img { width: 41.667vw; height: 13.889vw; }
-  .em_home_store_status { margin-top: 3.333vw; font-size: 3.472vw; }
   .em_home_hero_diary { height: 150vw; }
   .em_home_diary_list { top: 10vw; left: 6.667vw; right: 6.667vw; width: auto; margin-left: 0; gap: 4.444vw; }
   .em_home_diary_list::before { top: 5.556vw; bottom: -55.556vw; left: 8.333vw; width: 0.556vw; }
